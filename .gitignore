@@ -1,0 +1,65 @@
+# Python virtual environment & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDA Pro databases & temporary files
+*.idb
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.mcp_port
+*.ida_launch.log
+
+# Ghidra / Radare2 project files
+*.gpr
+*.rep/
+
+# Raw challenge binaries & archives (do not commit copyrighted binaries)
+binaries/
+challenges_raw/
+*.exe
+*.dll
+*.sys
+*.elf
+*.macho
+*.dylib
+*.so
+*.apk
+*.dex
+*.jar
+*.class
+*.wasm
+*.img
+*.pcap
+*.pcapng
+*.bin
+*.dmp
+*.dump
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# Compiled local solver artifacts
+*.o
+*.obj
+*.out
+*.dSYM/
+
+# Personal scratch notes & logs (keep private drafts out of Git history)
+notes/
+scratch/
+*.log
+*.local.*
+
+# OS & IDE files
+.DS_Store
+.vscode/
+.idea/

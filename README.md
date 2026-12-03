@@ -1,0 +1,59 @@
+# Reverse Engineering & CTF Writeups
+
+個人逆向工程與演算法分析題解合集，聚焦於二進位靜態分析、密碼演算法還原、虛擬機（VM）結構拆解與自動化約束求解。
+
+所有收錄題目均來自公開教育練習平台與歷屆官方賽事，每道題附帶**可獨立複現的求解腳本 / 註冊機（Keygen）**（不依賴原始執行檔或本機絕對路徑，可直接執行驗證）。
+
+---
+
+## 題解索引
+
+| # | 平台 / 賽事 | 題目 | 架構 / 格式 | 核心技術 | 題解與腳本 |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| — | *待新增* | — | — | — | — |
+
+---
+
+## 分析與求解工具鏈
+
+- **靜態反編譯與結構分析**：IDA Pro 9.1、`radare2`、`jadx`、`LIEF`、`pefile`
+- **反組譯與模擬執行**：`Capstone`、`Unicorn Engine`
+- **約束求解與密碼分析**：`z3-solver` (SMT)、`PyCryptodome`、C 語言平行搜尋
+
+---
+
+## 環境配置與複現方式
+
+建議使用 Python 3.12 虛擬環境（透過 `uv` 或標準 `venv`）：
+
+```bash
+git clone https://github.com/juzhongGao/ctf-writeups.git
+cd ctf-writeups
+
+# 使用 uv 快速建立環境並安裝依賴
+uv venv --python 3.12 .venv
+source .venv/bin/activate
+uv pip install -r requirements.txt
+
+# 執行任一題目的獨立求解 / 驗證腳本
+python3 <platform>/<challenge>/solve.py
+```
+
+---
+
+## 目錄規範
+
+```text
+re-writeups/
+├── README.md                  # 索引與環境說明
+├── requirements.txt           # Python 求解依賴
+├── templates/                 # 題解與求解腳本標準模板
+└── <platform>/
+    └── <challenge>/
+        ├── writeup.md         # 完整分析報告（定位、演算法還原、求解推導）
+        └── solve.py           # 內嵌提取常數、含自檢斷言的獨立求解腳本
+```
+
+## 聲明
+
+本倉庫內容僅供逆向工程與資安防禦技術學習交流。所有原始題目版權歸各平台與原出題作者所有，倉庫不包含題目原始二進位執行檔。
