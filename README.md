@@ -11,6 +11,7 @@
 | # | 平台 / 賽事 | 題目 | 架構 / 格式 | 核心技術 | 題解與腳本 |
 | :-: | :--- | :--- | :--- | :--- | :--- |
 | 01 | DownUnderCTF 2025 | `rocky` | ELF x86-64 (C) | MD5 + AES-128-CBC、`alloca` 堆疊別名辨析、Unicorn 模擬驗證 | [Writeup](DUCTF2025/01_rocky/writeup.md) · [solve.py](DUCTF2025/01_rocky/solve.py) |
+| 02 | DownUnderCTF 2024 | `rusty_vault` | ELF x86-64 (Rust) | Rust ABI 與內聯庫降噪、SIMD 常數拆分還原、AES-256-GCM 逆推 | [Writeup](DUCTF2024/02_rusty_vault/writeup.md) · [solve.py](DUCTF2024/02_rusty_vault/solve.py) |
 
 ---
 
