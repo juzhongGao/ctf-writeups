@@ -14,6 +14,7 @@
 | 02 | DownUnderCTF 2024 | `rusty_vault` | ELF x86-64 (Rust) | Rust ABI 與內聯庫降噪、SIMD 常數拆分還原、AES-256-GCM 逆推 | [Writeup](DUCTF2024/02_rusty_vault/writeup.md) · [solve.py](DUCTF2024/02_rusty_vault/solve.py) |
 | 03 | LA CTF 2026 | `the-three-sat-problem` | ELF x86-64 (C, Stripped) | 無符號定位、Capstone 1.3 萬指令符號提升、z3 SAT 求解與唯一性證明 | [Writeup](LACTF2026/03_three_sat_problem/writeup.md) · [solve.py](LACTF2026/03_three_sat_problem/solve.py) |
 | 04 | DownUnderCTF 2024 | `ternary-brained` | ELF x86-64 (Go 靜態連結) | Go `string` 標頭提取、Floyd-Warshall Brainfuck 編譯器逆向、Base-3 解碼與 VM 執行 | [Writeup](DUCTF2024/04_ternary_brained/writeup.md) · [solve.py](DUCTF2024/04_ternary_brained/solve.py) |
+| 05 | DownUnderCTF 2025 | `bilingual` | Python + **PE32+ x86-64 DLL** | Python `ctypes` 雙向回呼、有狀態 RC4 + djb2-XOR 解密鏈、跨平台 Unicorn 模擬 Windows DLL | [Writeup](DUCTF2025/05_bilingual/writeup.md) · [solve.py](DUCTF2025/05_bilingual/solve.py) |
 
 ---
 
