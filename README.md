@@ -16,6 +16,7 @@
 | 04 | DownUnderCTF 2024 | `ternary-brained` | ELF x86-64 (Go 靜態連結) | Go `string` 標頭提取、Floyd-Warshall Brainfuck 編譯器逆向、Base-3 解碼與 VM 執行 | [Writeup](DUCTF2024/04_ternary_brained/writeup.md) · [solve.py](DUCTF2024/04_ternary_brained/solve.py) |
 | 05 | DownUnderCTF 2025 | `bilingual` | Python + **PE32+ x86-64 DLL** | Python `ctypes` 雙向回呼、有狀態 RC4 + djb2-XOR 解密鏈、跨平台 Unicorn 模擬 Windows DLL | [Writeup](DUCTF2025/05_bilingual/writeup.md) · [solve.py](DUCTF2025/05_bilingual/solve.py) |
 | 06 | DownUnderCTF 2025 | `SwiftPasswordManager`（三部曲：`ClickMe` / `LoadMe` / `CrackMe`） | ELF x86-64 (**Swift** / SwiftCrossUI) | Swift 閉包與小字串 ABI、43,690 輪 SHA-256 KDF + AES-256-GCM 密碼庫、z3 + 雙向 64-bit 雜湊逆向 | [Writeup](DUCTF2025/06_swift_password_manager/writeup.md) · [solve.py](DUCTF2025/06_swift_password_manager/solve.py) |
+| 07 | LA CTF 2024 | `java-island` | **JVM Bytecode** (JAR / Java 21 Swing) | `jadx`/`javap` 位元組碼逆向、8 狀態 FSM 建模、$2^8$ SHA-256 原像枚舉與 BFS 最短路徑求解 | [Writeup](LACTF2024/07_java_island/writeup.md) · [solve.py](LACTF2024/07_java_island/solve.py) |
 
 ---
 
