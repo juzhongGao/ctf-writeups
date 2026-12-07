@@ -18,6 +18,7 @@
 | 06 | DownUnderCTF 2025 | `SwiftPasswordManager`（三部曲：`ClickMe` / `LoadMe` / `CrackMe`） | ELF x86-64 (**Swift** / SwiftCrossUI) | Swift 閉包與小字串 ABI、43,690 輪 SHA-256 KDF + AES-256-GCM 密碼庫、z3 + 雙向 64-bit 雜湊逆向 | [Writeup](DUCTF2025/06_swift_password_manager/writeup.md) · [solve.py](DUCTF2025/06_swift_password_manager/solve.py) |
 | 07 | LA CTF 2024 | `java-island` | **JVM Bytecode** (JAR / Java 21 Swing) | `jadx`/`javap` 位元組碼逆向、8 狀態 FSM 建模、$2^8$ SHA-256 原像枚舉與 BFS 最短路徑求解 | [Writeup](LACTF2024/07_java_island/writeup.md) · [solve.py](LACTF2024/07_java_island/solve.py) |
 | 08 | BYUCTF 2025 | `Baby Android 2` | **Android APK** (`DEX` + ARM64 JNI `.so`) | `jadx` DEX 與 JNI 符號定位、ARM64 魔數除法取模（`% 47`）還原、Unicorn ARM64 原生機器碼模擬驗證 | [Writeup](BYUCTF2025/08_baby_android_2/writeup.md) · [solve.py](BYUCTF2025/08_baby_android_2/solve.py) |
+| 09 | HeroCTF 2025 | `Freeda Native Hook` | **Android APK** (`DEX` + ARM64 JNI `libv3.so`) | 原生 Root/Frida 自檢分析、CFF 控制流平坦化＋仿射置換 `ROR8` 解密還原、Unicorn ARM64 完整 JNI 模擬 | [Writeup](HeroCTF2025/09_freeda_native_hook/writeup.md) · [solve.py](HeroCTF2025/09_freeda_native_hook/solve.py) |
 
 ---
 
