@@ -21,6 +21,7 @@ __pycache__/
 
 # Raw challenge binaries & archives (do not commit copyrighted binaries)
 binaries/
+binaries_set2/
 challenges_raw/
 *.exe
 *.dll
@@ -30,6 +31,7 @@ challenges_raw/
 *.dylib
 *.so
 *.apk
+*.ipa
 *.dex
 *.jar
 *.class
