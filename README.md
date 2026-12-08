@@ -20,6 +20,7 @@
 | 08 | BYUCTF 2025 | `Baby Android 2` | **Android APK** (`DEX` + ARM64 JNI `.so`) | `jadx` DEX 與 JNI 符號定位、ARM64 魔數除法取模（`% 47`）還原、Unicorn ARM64 原生機器碼模擬驗證 | [Writeup](BYUCTF2025/08_baby_android_2/writeup.md) · [solve.py](BYUCTF2025/08_baby_android_2/solve.py) |
 | 09 | HeroCTF 2025 | `Freeda Native Hook` | **Android APK** (`DEX` + ARM64 JNI `libv3.so`) | 原生 Root/Frida 自檢分析、CFF 控制流平坦化＋仿射置換 `ROR8` 解密還原、Unicorn ARM64 完整 JNI 模擬 | [Writeup](HeroCTF2025/09_freeda_native_hook/writeup.md) · [solve.py](HeroCTF2025/09_freeda_native_hook/solve.py) |
 | 10 | MHC CTF 2025 | `Native Echoes Of Moria` | **Android APK** (`DEX` + ARM64 JNI `libnative-lib.so`) | `jadx` 資源與靜默 JNI 追蹤、NDK `libc++` SSO 內聯字串佈局解析、Unicorn ARM64 `NewStringUTF` 模擬驗證 | [Writeup](MHC2025/10_native_echoes_of_moria/writeup.md) · [solve.py](MHC2025/10_native_echoes_of_moria/solve.py) |
+| 11 | DownUnderCTF 2024 | `pressing-buttons` | **iOS `.ipa`** (Mach-O ARM64 / Objective-C) | Mach-O ARM64 ObjC 逆向、HSV 彩度衰減機制、5-排列 Lehmer Code (`tgamma`) 解碼、Unicorn ARM64 實機驗證 | [Writeup](DUCTF2024/11_pressing_buttons/writeup.md) · [solve.py](DUCTF2024/11_pressing_buttons/solve.py) |
 
 ---
 
