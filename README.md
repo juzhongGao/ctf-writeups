@@ -22,6 +22,7 @@
 | 10 | MHC CTF 2025 | `Native Echoes Of Moria` | **Android APK** (`DEX` + ARM64 JNI `libnative-lib.so`) | `jadx` 資源與靜默 JNI 追蹤、NDK `libc++` SSO 內聯字串佈局解析、Unicorn ARM64 `NewStringUTF` 模擬驗證 | [Writeup](MHC2025/10_native_echoes_of_moria/writeup.md) · [solve.py](MHC2025/10_native_echoes_of_moria/solve.py) |
 | 11 | DownUnderCTF 2024 | `pressing-buttons` | **iOS `.ipa`** (Mach-O ARM64 / Objective-C) | Mach-O ARM64 ObjC 逆向、HSV 彩度衰減機制、5-排列 Lehmer Code (`tgamma`) 解碼、Unicorn ARM64 實機驗證 | [Writeup](DUCTF2024/11_pressing_buttons/writeup.md) · [solve.py](DUCTF2024/11_pressing_buttons/solve.py) |
 | 12 | DaVinciCTF 2025 | `VinciVault` | **iOS `.ipa`** (Fat Mach-O `armv7`/`arm64`/`arm64e` / ObjC) | Fat Mach-O 多架構比對、`__cfstring`/`__objc_selrefs` 還原、循環 XOR 與 Unicorn ARM64 `_objc_msgSend` 模擬 | [Writeup](DaVinciCTF2025/12_vincivault/writeup.md) · [solve.py](DaVinciCTF2025/12_vincivault/solve.py) |
+| 13 | DownUnderCTF 2025 | `skippy` | **Windows PE32+** Console x86-64 (MinGW GCC) | PE32+ COFF/TLS 分析、7 處故意存取違規跳過、位移金鑰 + `tiny-AES-c` CBC、Unicorn x86-64 頁保護模擬 | [Writeup](DUCTF2025/13_skippy/writeup.md) · [solve.py](DUCTF2025/13_skippy/solve.py) |
 
 ---
 
