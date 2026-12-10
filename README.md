@@ -24,6 +24,7 @@
 | 12 | DaVinciCTF 2025 | `VinciVault` | **iOS `.ipa`** (Fat Mach-O `armv7`/`arm64`/`arm64e` / ObjC) | Fat Mach-O 多架構比對、`__cfstring`/`__objc_selrefs` 還原、循環 XOR 與 Unicorn ARM64 `_objc_msgSend` 模擬 | [Writeup](DaVinciCTF2025/12_vincivault/writeup.md) · [solve.py](DaVinciCTF2025/12_vincivault/solve.py) |
 | 13 | DownUnderCTF 2025 | `skippy` | **Windows PE32+** Console x86-64 (MinGW GCC) | PE32+ COFF/TLS 分析、7 處故意存取違規跳過、位移金鑰 + `tiny-AES-c` CBC、Unicorn x86-64 頁保護模擬 | [Writeup](DUCTF2025/13_skippy/writeup.md) · [solve.py](DUCTF2025/13_skippy/solve.py) |
 | 14 | LA CTF 2026 | `reflection` | ELF x86-64 (**Rust** + `.eh_frame` DWARF VM) | Rust `panic!` 展開鏈劫持、4-FDE DWARF CFI Weird Machine、40×7 位元 Nonogram z3 求解與 DWARF 堆疊機驗證 | [Writeup](LACTF2026/14_reflection/writeup.md) · [solve.py](LACTF2026/14_reflection/solve.py) |
+| 15 | LA CTF 2026 | `1986` | **DOS/MBR FAT12** (16-bit MS-DOS MZ) | FAT12 映像解析、16-bit Open Watcom 逆向、20-bit 滾動雜湊 + Fibonacci LFSR 代數還原、Unicorn 16-bit 實模式驗證 | [Writeup](LACTF2026/15_1986/writeup.md) · [solve.py](LACTF2026/15_1986/solve.py) |
 
 ---
 
