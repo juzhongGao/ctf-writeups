@@ -22,6 +22,7 @@ __pycache__/
 # Raw challenge binaries & archives (do not commit copyrighted binaries)
 binaries/
 binaries_set2/
+binaries_set3/
 challenges_raw/
 *.exe
 *.dll
