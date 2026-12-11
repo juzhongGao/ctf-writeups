@@ -26,6 +26,7 @@
 | 14 | LA CTF 2026 | `reflection` | ELF x86-64 (**Rust** + `.eh_frame` DWARF VM) | Rust `panic!` 展開鏈劫持、4-FDE DWARF CFI Weird Machine、40×7 位元 Nonogram z3 求解與 DWARF 堆疊機驗證 | [Writeup](LACTF2026/14_reflection/writeup.md) · [solve.py](LACTF2026/14_reflection/solve.py) |
 | 15 | LA CTF 2026 | `1986` | **DOS/MBR FAT12** (16-bit MS-DOS MZ) | FAT12 映像解析、16-bit Open Watcom 逆向、20-bit 滾動雜湊 + Fibonacci LFSR 代數還原、Unicorn 16-bit 實模式驗證 | [Writeup](LACTF2026/15_1986/writeup.md) · [solve.py](LACTF2026/15_1986/solve.py) |
 | 16 | BYUCTF 2025 | `llir` | **LLVM IR** (`.ll`, Clang 19.1.7) | LLVM IR SSA 自動提升至 z3 SMT 求解、33 條線性約束唯一性證明與純 Python IR 直譯器驗證 | [Writeup](BYUCTF2025/16_llir/writeup.md) · [solve.py](BYUCTF2025/16_llir/solve.py) |
+| 17 | SekaiCTF 2025 | `what-in-ternation` | ELF x86-64 (**AVX-512-VBMI**) | AVX-512 `vpermi2b`/`vpternlogd` 5,017 指令符號提升、Tseitin CNF z3 唯一解與純 Python 模擬驗證 | [Writeup](SekaiCTF2025/17_what_in_ternation/writeup.md) · [solve.py](SekaiCTF2025/17_what_in_ternation/solve.py) |
 
 ---
 
