@@ -27,6 +27,7 @@
 | 15 | LA CTF 2026 | `1986` | **DOS/MBR FAT12** (16-bit MS-DOS MZ) | FAT12 映像解析、16-bit Open Watcom 逆向、20-bit 滾動雜湊 + Fibonacci LFSR 代數還原、Unicorn 16-bit 實模式驗證 | [Writeup](LACTF2026/15_1986/writeup.md) · [solve.py](LACTF2026/15_1986/solve.py) |
 | 16 | BYUCTF 2025 | `llir` | **LLVM IR** (`.ll`, Clang 19.1.7) | LLVM IR SSA 自動提升至 z3 SMT 求解、33 條線性約束唯一性證明與純 Python IR 直譯器驗證 | [Writeup](BYUCTF2025/16_llir/writeup.md) · [solve.py](BYUCTF2025/16_llir/solve.py) |
 | 17 | SekaiCTF 2025 | `what-in-ternation` | ELF x86-64 (**AVX-512-VBMI**) | AVX-512 `vpermi2b`/`vpternlogd` 5,017 指令符號提升、Tseitin CNF z3 唯一解與純 Python 模擬驗證 | [Writeup](SekaiCTF2025/17_what_in_ternation/writeup.md) · [solve.py](SekaiCTF2025/17_what_in_ternation/solve.py) |
+| 18 | SekaiCTF 2025 | `gondola` | **Wasm-to-LuaJIT** (`.lua`) | WebAssembly/WASI 轉譯降噪、8 路 64-bit 混淆雜湊 `z3` BitVec 求解與碰撞成因分析 | [Writeup](SekaiCTF2025/18_gondola/writeup.md) · [solve.py](SekaiCTF2025/18_gondola/solve.py) |
 
 ---
 
