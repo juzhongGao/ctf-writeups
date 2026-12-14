@@ -28,6 +28,7 @@
 | 16 | BYUCTF 2025 | `llir` | **LLVM IR** (`.ll`, Clang 19.1.7) | LLVM IR SSA 自動提升至 z3 SMT 求解、33 條線性約束唯一性證明與純 Python IR 直譯器驗證 | [Writeup](BYUCTF2025/16_llir/writeup.md) · [solve.py](BYUCTF2025/16_llir/solve.py) |
 | 17 | SekaiCTF 2025 | `what-in-ternation` | ELF x86-64 (**AVX-512-VBMI**) | AVX-512 `vpermi2b`/`vpternlogd` 5,017 指令符號提升、Tseitin CNF z3 唯一解與純 Python 模擬驗證 | [Writeup](SekaiCTF2025/17_what_in_ternation/writeup.md) · [solve.py](SekaiCTF2025/17_what_in_ternation/solve.py) |
 | 18 | SekaiCTF 2025 | `gondola` | **Wasm-to-LuaJIT** (`.lua`) | WebAssembly/WASI 轉譯降噪、8 路 64-bit 混淆雜湊 `z3` BitVec 求解與碰撞成因分析 | [Writeup](SekaiCTF2025/18_gondola/writeup.md) · [solve.py](SekaiCTF2025/18_gondola/solve.py) |
+| 19 | DownUnderCTF 2025 | `godot` | **Godot 4.4.1** (PE32+ + 加密 `.pck`) | PE 交叉參照提取 `script_encryption_key`、AES-256-CFB `.pck` 解密與 TileMap 像素字 OCR 還原 | [Writeup](DUCTF2025/19_godot/writeup.md) · [solve.py](DUCTF2025/19_godot/solve.py) |
 
 ---
 
