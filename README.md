@@ -33,6 +33,7 @@
 | 21 | SekaiCTF 2024 | `x64-extension` | ELF x86-64 (靜態 Stripped / AES-NI) | 靜態入口定位、x86-64 AES-NI 金鑰排程逆向、魔改 Rcon AES-256-CBC 解密與重加密驗證 | [Writeup](SekaiCTF2024/21_x64_extension/writeup.md) · [solve.py](SekaiCTF2024/21_x64_extension/solve.py) |
 | 22 | corCTF 2025 | `tagme` | ELF x86-64 (PIE Stripped) | De Mol 3 符號 Collatz 2-Tag System、$n=27$ 冰雹峰值溢位與 Unicorn 實機驗證 | [Writeup](corCTF2025/22_tagme/writeup.md) · [solve.py](corCTF2025/22_tagme/solve.py) |
 | 23 | corCTF 2025 | `bubble-vm` | ELF x86-64 (自訂 29 指令 Tape VM) | VM 跳躍表逆向、64-bit LCG 大小寫翻轉狀態機、$6\times 6$ 矩陣方程式 $M B^2 = B$ 求逆與 VM 驗證 | [Writeup](corCTF2025/23_bubble_vm/writeup.md) · [solve.py](corCTF2025/23_bubble_vm/solve.py) |
+| 24 | corCTF 2025 | `roll-vm` | ELF x86-64 (靜態 Stripped / 滾動暫存器 VM) | 19 指令滾動暫存器 VM 逆向、$2^{64}-1$ 延遲迴圈不變量證明與狀態快轉模擬 | [Writeup](corCTF2025/24_roll_vm/writeup.md) · [solve.py](corCTF2025/24_roll_vm/solve.py) |
 
 ---
 
