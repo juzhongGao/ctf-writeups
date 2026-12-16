@@ -31,6 +31,7 @@
 | 19 | DownUnderCTF 2025 | `godot` | **Godot 4.4.1** (PE32+ + 加密 `.pck`) | PE 交叉參照提取 `script_encryption_key`、AES-256-CFB `.pck` 解密與 TileMap 像素字 OCR 還原 | [Writeup](DUCTF2025/19_godot/writeup.md) · [solve.py](DUCTF2025/19_godot/solve.py) |
 | 20 | LA CTF 2026 | `starless_c` | ELF x86-64 (靜態無節頭 / SMC) | 58-`PT_LOAD` 頁記憶體推箱子、自修改 NOP-sled 勝利鏈、BFS 最短路徑與 Unicorn 實機驗證 | [Writeup](LACTF2026/20_starless_c/writeup.md) · [solve.py](LACTF2026/20_starless_c/solve.py) |
 | 21 | SekaiCTF 2024 | `x64-extension` | ELF x86-64 (靜態 Stripped / AES-NI) | 靜態入口定位、x86-64 AES-NI 金鑰排程逆向、魔改 Rcon AES-256-CBC 解密與重加密驗證 | [Writeup](SekaiCTF2024/21_x64_extension/writeup.md) · [solve.py](SekaiCTF2024/21_x64_extension/solve.py) |
+| 22 | corCTF 2025 | `tagme` | ELF x86-64 (PIE Stripped) | De Mol 3 符號 Collatz 2-Tag System、$n=27$ 冰雹峰值溢位與 Unicorn 實機驗證 | [Writeup](corCTF2025/22_tagme/writeup.md) · [solve.py](corCTF2025/22_tagme/solve.py) |
 
 ---
 
