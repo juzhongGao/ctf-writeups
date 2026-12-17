@@ -34,6 +34,7 @@
 | 22 | corCTF 2025 | `tagme` | ELF x86-64 (PIE Stripped) | De Mol 3 符號 Collatz 2-Tag System、$n=27$ 冰雹峰值溢位與 Unicorn 實機驗證 | [Writeup](corCTF2025/22_tagme/writeup.md) · [solve.py](corCTF2025/22_tagme/solve.py) |
 | 23 | corCTF 2025 | `bubble-vm` | ELF x86-64 (自訂 29 指令 Tape VM) | VM 跳躍表逆向、64-bit LCG 大小寫翻轉狀態機、$6\times 6$ 矩陣方程式 $M B^2 = B$ 求逆與 VM 驗證 | [Writeup](corCTF2025/23_bubble_vm/writeup.md) · [solve.py](corCTF2025/23_bubble_vm/solve.py) |
 | 24 | corCTF 2025 | `roll-vm` | ELF x86-64 (靜態 Stripped / 滾動暫存器 VM) | 19 指令滾動暫存器 VM 逆向、$2^{64}-1$ 延遲迴圈不變量證明與狀態快轉模擬 | [Writeup](corCTF2025/24_roll_vm/writeup.md) · [solve.py](corCTF2025/24_roll_vm/solve.py) |
+| 25 | corCTF 2024 | `digest_me` | ELF x86-64 (PIE Stripped / 969 KB 布林電路) | 176k 位元級指令常數辨識、全零 IV 64 輪 MD5 還原、結構約束分析與雙重驗證 | [Writeup](corCTF2024/25_digest_me/writeup.md) · [solve.py](corCTF2024/25_digest_me/solve.py) |
 
 ---
 
