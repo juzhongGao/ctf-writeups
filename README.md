@@ -36,6 +36,7 @@
 | 24 | corCTF 2025 | `roll-vm` | ELF x86-64 (靜態 Stripped / 滾動暫存器 VM) | 19 指令滾動暫存器 VM 逆向、$2^{64}-1$ 延遲迴圈不變量證明與狀態快轉模擬 | [Writeup](corCTF2025/24_roll_vm/writeup.md) · [solve.py](corCTF2025/24_roll_vm/solve.py) |
 | 25 | corCTF 2024 | `digest_me` | ELF x86-64 (PIE Stripped / 969 KB 布林電路) | 176k 位元級指令常數辨識、全零 IV 64 輪 MD5 還原、結構約束分析與雙重驗證 | [Writeup](corCTF2024/25_digest_me/writeup.md) · [solve.py](corCTF2024/25_digest_me/solve.py) |
 | 26 | DiceCTF 2025 | `ono` | ELF x86-64 (4 層 `memfd_create` 洋蔥鏈) | ELF 魔數已知明文反推、雙射/模 $2^{64}$ 求解、`memfrob` 與 `z3` 8×8 Nurikabe 唯一解 | [Writeup](DiceCTF2025/26_ono/writeup.md) · [solve.py](DiceCTF2025/26_ono/solve.py) |
+| 27 | DiceCTF 2025 | `debugalyzer` | ELF x86-64 (DWARF v4 `.debug_line` VM) | 自訂 DWARF Extended Opcode (`0x51`/`0x52`) 解析、200 條約束 `z3` 唯一解與原位修補驗證 | [Writeup](DiceCTF2025/27_debugalyzer/writeup.md) · [solve.py](DiceCTF2025/27_debugalyzer/solve.py) |
 
 ---
 
